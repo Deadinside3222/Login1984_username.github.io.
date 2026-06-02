@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Abdullokh Yusupov · Bilgisayar Mühendisliği Öğrencisi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.55;
+            color: #111;
+            background: #fff;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+        /* header / name area */
+        h1 {
+            font-size: 2.4rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.4rem;
+        }
+        .contact-links {
+            font-size: 1rem;
+            color: #2c6e9e;
+            margin: 0.5rem 0 0.75rem 0;
+            word-break: break-word;
+        }
+        .contact-links a {
+            color: #2c6e9e;
+            text-decoration: none;
+            border-bottom: 1px solid #d0e2f0;
+        }
+        .contact-links a:hover {
+            border-bottom-color: #2c6e9e;
+        }
+        .role {
+            font-size: 1.2rem;
+            font-weight: 450;
+            color: #1a1a1a;
+            background: #f4f6f9;
+            display: inline-block;
+            padding: 0.2rem 0.7rem;
+            border-radius: 20px;
+            margin: 0.5rem 0 0.8rem 0;
+        }
+        hr {
+            margin: 1.8rem 0 1.8rem 0;
+            border: none;
+            border-top: 1px solid #eaeef2;
+        }
+        h2 {
+            font-size: 1.6rem;
+            font-weight: 550;
+            margin: 1.8rem 0 1rem 0;
+            letter-spacing: -0.3px;
+            border-left: 4px solid #2c6e9e;
+            padding-left: 0.8rem;
+        }
+        h3 {
+            font-size: 1.2rem;
+            font-weight: 550;
+            margin: 1.2rem 0 0.6rem 0;
+            color: #1f2d3d;
+        }
+        .project-item, .pub-item {
+            margin-bottom: 1.3rem;
+        }
+        .project-title {
+            font-weight: 600;
+            font-size: 1.05rem;
+        }
+        .project-meta {
+            color: #2c6e9e;
+            font-family: monospace;
+            font-size: 0.85rem;
+        }
+        .description {
+            margin-top: 0.2rem;
+            color: #2c3e44;
+        }
+        ul.skills-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin: 0.8rem 0 0.4rem 0;
+        }
+        ul.skills-list li {
+            background: #eef2f7;
+            padding: 0.2rem 0.9rem;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 450;
+        }
+        .badge-lang {
+            background: #e9ecef;
+            border-radius: 20px;
+            padding: 0.2rem 0.8rem;
+            font-size: 0.85rem;
+            display: inline-block;
+            margin-right: 0.5rem;
+            margin-bottom: 0.3rem;
+        }
+        footer {
+            margin-top: 3rem;
+            font-size: 0.8rem;
+            color: #6c7a89;
+            border-top: 1px solid #eaeef2;
+            padding-top: 1.5rem;
+            text-align: left;
+        }
+        a {
+            color: #1d5b8e;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 1.2rem;
+            }
+            h1 {
+                font-size: 1.9rem;
+            }
+            h2 {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- İsim ve iletişim (style ezyang) -->
+    <h1>Abdullokh Yusupov</h1>
+    <div class="contact-links">
+        abdullokh.yusupov@nisantasi.edu.tr • 
+        <a href="#">GitHub</a> • 
+        <a href="#">LinkedIn</a> • 
+        <a href="#">Résumé (CV)</a>
+    </div>
+    
+    <div class="role">
+        🖥️ Bilgisayar Mühendisliği Öğrencisi | Nişantaşı Üniversitesi, İstanbul
+    </div>
+    
+    <p style="margin: 1rem 0 0.2rem 0;">
+        Merhaba! Ben Abdullokh. Şu anda İstanbul'da <strong>Bilgisayar Mühendisliği</strong> okuyorum. 
+        Siber güvenlik, web teknolojileri ve sistem programlama ile ilgileniyorum. 
+        Okul projelerimin yanı sıra siber güvenlik odaklı küçük web araçları geliştiriyorum.
+        Amacım sağlam temel bilgilerle çalışan, güvenli yazılımlar üretmek.
+    </p>
+    
+    <!-- Teknik yetkinlikler (C++, JS, HTML, SQL, İngilizce) -->
+    <h2>🛠️ Teknik Bilgiler & Diller</h2>
+    <ul class="skills-list">
+        <li>C++</li><li>JavaScript</li><li>C</li><li>HTML5 / CSS</li><li>SQL (öğreniyorum)</li>
+    </ul>
+    <div style="margin: 0.6rem 0 0 0;">
+        <span class="badge-lang">🇺🇿 Uzbek (native)</span>
+        <span class="badge-lang">🇹🇷 Turkish (advanced / C1)</span>
+        <span class="badge-lang">🇬🇧 English (intermediate / B1–B2)</span>
+    </div>
+    <p style="margin-top: 0.6rem; font-size:0.92rem;">
+        🌱 Şu anda <strong>SQL</strong> ve pratik İngilizce becerilerimi geliştiriyorum. Ayrıca siber güvenlik senaryoları için JavaScript + backend temelleri üzerinde çalışıyorum.
+    </p>
+    
+    <!-- Projelerim (siber güvenlik siteleri / araçları) -->
+    <h2>🔐 Seçkin Projeler (Siber Güvenlik & Web)</h2>
+    
+    <div class="project-item">
+        <div class="project-title">🛡️ PhishGuard · URL Güvenlik Denetleyicisi</div>
+        <div class="project-meta">HTML, JavaScript, (public API) | siber güvenlik</div>
+        <div class="description">Kullanıcıların şüpheli linkleri kontrol etmesini sağlayan statik web arayüzü. Şüpheli desenleri analiz eder ve basit rapor oluşturur. Siber güvenlik farkındalığı için tasarlandı.</div>
+    </div>
+    
+    <div class="project-item">
+        <div class="project-title">📁 CyberSafe Blog & Bilgi Platformu</div>
+        <div class="project-meta">HTML, CSS, JavaScript, (içerik yönetimi simülasyonu)</div>
+        <div class="description">Kişisel bir siber güvenlik blogu: parola güvenliği, 2FA, temel saldırı vektörleri hakkında makaleler. Tamamen responsive, dark/light mode eklentili. Amacı: teknik olmayan kişilere siber hijyen öğretmek.</div>
+    </div>
+    
+    <div class="project-item">
+        <div class="project-title">🧪 XSS Lab Deney Paneli (Eğitim Amaçlı)</div>
+        <div class="project-meta">HTML + JavaScript (sandbox ortam)</div>
+        <div class="description">Basit bir test ortamı: öğrenciler için güvenli alanda XSS saldırılarının nasıl çalıştığını gösteren interaktif demo. Sadece eğitim ve savunma yöntemleri için oluşturuldu.</div>
+    </div>
+    
+    <div class="project-item">
+        <div class="project-title">🔎 PortSight · Basit Port Tarayıcı Fikri (Frontend simülasyonu)</div>
+        <div class="project-meta">HTML, JS (Node.js backend taslağı mevcut değil — frontend prototip)</div>
+        <div class="description">Siber güvenlik meraklıları için eğitim aracı. Backend planlanıyor, şu an arayüz ve mimari tasarım tamamlandı.</div>
+    </div>
+    
+    <!-- Akademi ve ek ilgi alanları (ezyang sitesindeki teaching / projects mantığı) -->
+    <h2>📚 Üniversite & Akademik İlgi Alanları</h2>
+    <p><strong>Nişantaşı Üniversitesi, İstanbul</strong> — Bilgisayar Mühendisliği (Lisans) · 2023 – devam ediyor</p>
+    <ul style="margin-left: 1.4rem; margin-top: 0.4rem;">
+        <li>Algoritmalar ve Veri Yapıları (C++)</li>
+        <li>Web Programlama (HTML/CSS/JS tabanlı projeler)</li>
+        <li>Siber Güvenliğe Giriş (kendi çalışmalarım ve CTF benzeri egzersizler)</li>
+        <li>Veritabanı Yönetimi (SQL – öğrenme aşaması)</li>
+    </ul>
+    
+    <h2>🧠 Diller ve İletişim</h2>
+    <p>✔️ Özbekçe (anadil) — Türkçe (akıcı, günlük ve teknik konular) — İngilizce (okuma / yazma orta seviye, geliştiriyorum).<br>
+    🌍 Aktif olarak teknik İngilizce makaleler okuyorum, dokümantasyon takibi yapıyorum. Hedef: yurt dışı staj ve uluslararası projeler.</p>
+    
+    <!-- Ekstra: ilgili olduğum projeler / topluluk (ezyang tarzı) -->
+    <h2>⚙️ İlgilendiğim Alanlar & Katkılar</h2>
+    <ul style="margin-left: 1.4rem;">
+        <li>Siber güvenlik araçları (web tabanlı)</li>
+        <li>Açık kaynak öğrenme toplulukları — çevrimiçi CTF yarışmaları (TryHackMe, CTFlearn)</li>
+        <li>Güvenli yazılım geliştirme prensipleri (C++ ve C temelli güvenlik kontrolleri)</li>
+        <li>Basit statik site jeneratörleriyle kişisel portfolyo geliştirme</li>
+    </ul>
+    
+    <footer>
+        📍 İstanbul, Türkiye  •  📧 abdullox03@mail.ru  <br>
+    </footer>
+</div>
+</body>
+</html>
